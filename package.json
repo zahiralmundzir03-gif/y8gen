@@ -1,0 +1,9 @@
+{
+  "name": "yugen-nexus",
+  "version": "26.2.0",
+  "private": true,
+  "description": "Yūgen Nexus v26.2.0 Sakura Edition — AlwaysOnline-first public proxy routing and embedded Downloader Hub",
+  "scripts": {
+    "check": "node scripts/check-inline-js.cjs && node scripts/check-downloaders.cjs && node scripts/check-proxy.cjs"
+  }
+}
